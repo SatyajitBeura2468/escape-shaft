@@ -1,101 +1,241 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d12,100:ffb347&height=200&section=header&text=ESCAPE%20SHAFT&fontColor=ece8dc&fontSize=56&fontAlignY=38&desc=Dig.%20Hide.%20Don%27t%20get%20caught.&descAlignY=60&descSize=18" alt="Escape Shaft" width="100%" />
+<img src="assets/banner.svg" alt="ESCAPE SHAFT: Dig. Hide. Don't get caught." width="100%" />
 
-**A stealth tunnel-escape game. Five prisons. One shovel. One way out.**
+<a href="https://escape-shaft.vercel.app">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=FFB347&center=true&vCenter=true&width=720&height=44&lines=Take+the+shovel+from+under+your+bed.;Push+the+chair.+Climb+through+the+vent.;Dig+under+the+wall.+Put+everything+back.;Trap+the+guards.+Beat+five+prisons." alt="Take the shovel. Push the chair. Dig under the wall. Beat five prisons." />
+</a>
 
-[▶ **PLAY ESCAPE SHAFT**](https://escape-shaft.vercel.app)
+<br/>
 
+[![Play now](https://img.shields.io/badge/%E2%96%B6%20PLAY%20NOW-escape--shaft.vercel.app-5cff8c?style=for-the-badge&labelColor=0b0d12)](https://escape-shaft.vercel.app)
+&nbsp;
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSatyajitBeura2468%2Fescape-shaft&project-name=escape-shaft&repository-name=escape-shaft)
 
-![Single file](https://img.shields.io/badge/single%20file-index.html-ffb347?style=for-the-badge&labelColor=0b0d12)
-![Zero dependencies](https://img.shields.io/badge/dependencies-none-ffb347?style=for-the-badge&labelColor=0b0d12)
-![Mobile ready](https://img.shields.io/badge/mobile-touch%20controls-ffb347?style=for-the-badge&labelColor=0b0d12)
-![Beura Labs](https://img.shields.io/badge/a-Beura%20Labs%20game-ffb347?style=for-the-badge&labelColor=0b0d12)
+![HTML5 Canvas](https://img.shields.io/badge/HTML5-Canvas-e34f26?style=flat-square&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/Vanilla-JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
+![Web Audio](https://img.shields.io/badge/Web-Audio%20API-ffb347?style=flat-square&labelColor=0b0d12)
+![Zero dependencies](https://img.shields.io/badge/dependencies-0-5cff8c?style=flat-square&labelColor=0b0d12)
+![Mobile ready](https://img.shields.io/badge/mobile-touch%20controls-7fb4ff?style=flat-square&labelColor=0b0d12)
+![Deployed on Vercel](https://img.shields.io/badge/deployed%20on-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Last commit](https://img.shields.io/github/last-commit/SatyajitBeura2468/escape-shaft?style=flat-square&labelColor=0b0d12&color=ffb347)
+
+<br/>
+
+**[The Story](#-the-story)** &nbsp;&bull;&nbsp; **[How It Plays](#%EF%B8%8F-how-a-level-plays)** &nbsp;&bull;&nbsp; **[Features](#-features)** &nbsp;&bull;&nbsp; **[The Prisons](#%EF%B8%8F-the-five-prisons)** &nbsp;&bull;&nbsp; **[Controls](#-controls)** &nbsp;&bull;&nbsp; **[Run It](#-run-it)** &nbsp;&bull;&nbsp; **[Under the Hood](#-under-the-hood)** &nbsp;&bull;&nbsp; **[Credits](#-credits)**
 
 </div>
 
----
+<br/>
 
-## The story
+> *Five prisons. One shovel. One way out.*
+> A stealth-puzzle tunnel-escape game that runs from a single HTML file, on your laptop or on your phone.
 
-Arjun Rao was a science teacher in a quiet river town. He was also the only one who asked why the well water had turned black.
+<br/>
 
-The factory was poisoning the river, and the local inspector had been paid to look away. Arjun had proof. For that, he got seven minutes in court and fifteen years behind bars.
+<table align="center">
+<tr>
+<td align="center" width="180"><h2>5</h2><sub>PRISONS<br/>of rising difficulty</sub></td>
+<td align="center" width="180"><h2>1</h2><sub>FILE<br/>the whole game</sub></td>
+<td align="center" width="180"><h2>0</h2><sub>DEPENDENCIES<br/>no libraries, no assets</sub></td>
+<td align="center" width="180"><h2>100%</h2><sub>SYNTHESISED<br/>sound and music in code</sub></td>
+</tr>
+</table>
+
+<br/>
+
+## 🎬 The Story
+
+Arjun Rao was a science teacher in a quiet river town. He was also the only person who asked why the well water had turned black.
+
+The factory was poisoning the river, and the local inspector had been paid to look away. Arjun had the proof. For that, he got **seven minutes in court and fifteen years behind bars**.
 
 Tonight, he starts digging.
 
-## How a level plays
+The game opens with a full cinematic, plays a cutscene between every prison as Arjun's story unfolds, and ends with a finale and credits. This is a stealth puzzle with a plot.
 
-You start in a locked cell with a shovel hidden under your bed. The door will not open, so the route out is up to you.
+<br/>
 
-1. **Take the shovel** from under the bed.
-2. **Find a way out of the cell.** Push a chair under the glowing vent and climb through.
-3. **Reach the ground floor** and uncover the hole in the floor.
-4. **Dig** under the wall toward the green exit hatch, then up through the grass.
-5. **Put everything back.** Guards notice moved furniture, open holes and a shovel in plain sight.
+## 🕳️ How a Level Plays
 
-## What makes it fun
+You wake in a locked cell. The door will not open, so the way out is yours to find.
 
-- **Furniture matters.** Chairs and crates are your ladder and your cover, but a chair that is out of place gets noticed.
-- **Trap the guards.** Underground, cave in the tunnel behind you, or slide the crate over the hole while a guard is below. A trapped guard goes mad, screams, and the others come to see why.
-- **Guards have lives.** Phone calls, tiffin, chai, naps, puja, visitors at the gate. Get close underground to overhear them. Guard voices use your browser's speech synthesis.
-- **Roll call.** A timer forces you back to your cell at regular intervals.
-- **Noise.** Digging is loud. Fill the noise meter and a guard comes to check your cell.
-- **Tools of the trade.** Hide in lockers, cut the power at the fuse box, lure guards with the radio, watch the CCTV feeds, and trade favours with prisoners.
-- **A full story.** Cinematic intro, a cutscene between every prison, an ending, and credits.
-- **A hidden bonus mode** waits for anyone who finishes the game.
+```mermaid
+flowchart LR
+    A(["Wake up in your cell"]) --> B["Take the shovel<br/>from under the bed"]
+    B --> C["Door is locked:<br/>push the chair under the vent"]
+    C --> D["Climb out and reach<br/>the ground floor"]
+    D --> E["Uncover the hole<br/>in the floor"]
+    E --> F["Dig under the wall<br/>toward the green hatch"]
+    F --> G(["Break through the grass<br/>FREEDOM"])
+    F -. "digging is loud" .-> H["A guard comes<br/>to check your cell"]
+    H -. "put everything back<br/>before he arrives" .-> B
+```
 
-## The five prisons
+**The golden rule: put everything back.** Guards notice moved furniture, an open hole, an empty cell, and a shovel left in plain sight. Any of those means suspicion, and suspicion means a chase.
 
-| # | Prison | Layout | Guards | Tagline |
-|---|--------|--------|--------|---------|
-| 1 | County Lockup | 1 floor, 2 rooms | 1 | Small cell. Big plans. |
-| 2 | Cellblock C | 2 floors, 2 rooms | 2 | Two floors. One locked door. One vent. |
-| 3 | Warehouse Annex | 2 floors, 3 rooms | 2 | A warehouse of secrets. Every room has a price. |
-| 4 | Fortress Wing | 3 floors, 3 rooms | 3 | Stone walls. Cameras. Prisoners with debts. |
-| 5 | Maximum Security | 3 floors, 4 rooms | 4 | Maximum security. Nobody has ever left. |
+<br/>
 
-## Controls
+## ✨ Features
 
-| Action | Keyboard | Touch |
-|--------|----------|-------|
-| Move, climb, dig | Arrow keys or WASD | On-screen D-pad |
-| Use (shovel, locker, fuse box, radio, CCTV, pickups, talk) | `E` | **E** button |
-| Grab furniture. Move toward it to push, away to pull | `G` | **G** button |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🪑 Furniture matters
+Chairs and crates are your ladder and your cover. Push them, pull them and climb them. But a chair that is out of place gets noticed.
+
+</td>
+<td width="33%" valign="top">
+
+### 🪤 Trap the guards
+Cave in the tunnel behind you, or slide the crate over the hole while a guard is below. A trapped guard goes **mad**, screams, and brings the others running.
+
+</td>
+<td width="33%" valign="top">
+
+### 🗣️ Guards with lives
+Phone calls home, tiffin, chai, naps, puja, visitors at the gate. Get close to overhear them. Their voices come from your browser's speech engine.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🔊 Noise
+Every swing of the shovel is loud, and rock is louder than sand. Fill the noise meter and a guard walks over to look.
+
+</td>
+<td valign="top">
+
+### 📢 Roll call
+A countdown forces you back to your cell. Be in bed with a clean cell when the guard arrives, or he sounds the alarm.
+
+</td>
+<td valign="top">
+
+### 🧰 A full toolkit
+Hide in lockers. Cut the power at the fuse box. Lure guards with the radio. Watch the CCTV. Trade favours with prisoners and start a riot.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🌍 Layers of dirt
+Sand, clay, rock, stone and buried pipes, each with its own dig time, noise and sound. Every level is generated fresh.
+
+</td>
+<td valign="top">
+
+### 🎥 A real story
+Cinematic intro, a cutscene between every prison, a finale, and a credits roll with a live-synthesised piano score.
+
+</td>
+<td valign="top">
+
+### 🔓 A hidden bonus
+Finish the game and a second mode unlocks. You will not enjoy it as much as the guards do.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🏛️ The Five Prisons
+
+| # | Prison | Layout | Guards | Threat | Tagline |
+|:-:|--------|--------|:------:|:------:|---------|
+| **1** | County Lockup | 1 floor, 2 rooms | 1 | `▰▱▱▱▱` | *Small cell. Big plans.* |
+| **2** | Cellblock C | 2 floors, 2 rooms | 2 | `▰▰▱▱▱` | *Two floors. One locked door. One vent.* |
+| **3** | Warehouse Annex | 2 floors, 3 rooms | 2 | `▰▰▰▱▱` | *A warehouse of secrets. Every room has a price.* |
+| **4** | Fortress Wing | 3 floors, 3 rooms | 3 | `▰▰▰▰▱` | *Stone walls. Cameras. Prisoners with debts.* |
+| **5** | Maximum Security | 3 floors, 4 rooms | 4 | `▰▰▰▰▰` | *Maximum security. Nobody has ever left.* |
+
+Each prison has its own colour palette, wall texture, room set and lighting, from the amber brick of County Lockup to the blood-red steel of Maximum Security.
+
+<br/>
+
+## 🎮 Controls
+
+| Action | ⌨️ Keyboard | 📱 Touch |
+|--------|:-----------:|:--------:|
+| Move, climb, dig | `←` `↑` `→` `↓` or `W` `A` `S` `D` | On-screen D-pad |
+| Use: shovel, locker, fuse box, radio, CCTV, pick-ups, talk | `E` | **E** button |
+| Grab furniture (move toward it to push, away to pull) | `G` | **G** button |
+| Collapse the tunnel behind you | `E` (underground) | **E** button |
 | Mute guard voices | `M` | n/a |
 | Restart the level | `R` | n/a |
-| Open the how-to-play screen | `H` on the title screen | Tap **HOW TO PLAY** |
+| How to play | `H` on the title screen | Tap **HOW TO PLAY** |
 
-Walk into chairs, crates and beds to climb them.
+> **Tip:** walk into chairs, crates and beds to climb them.
 
-## Play it
+<br/>
+
+## 🚀 Run It
 
 The whole game is one self-contained `index.html`. There is nothing to install and nothing to build.
 
-**Locally**
+**▶ Play online:** https://escape-shaft.vercel.app
+
+**💻 Run locally**
 
 ```bash
 git clone https://github.com/SatyajitBeura2468/escape-shaft.git
 cd escape-shaft
-# open index.html in any modern browser, or serve it:
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Then open `http://localhost:8000`. You can also just double-click `index.html`.
 
-**On Vercel**
+**☁️ Deploy your own copy**
 
-[Play the live game](https://escape-shaft.vercel.app). Vercel hosts the static `index.html` directly, with no build step or extra settings.
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSatyajitBeura2468%2Fescape-shaft&project-name=escape-shaft&repository-name=escape-shaft)
 
-## Built with
+Vercel detects a static site, so the defaults work with no settings changed.
 
-- HTML5 Canvas 2D for every pixel, including the cinematics
-- Web Audio API for digging, alarms, and the credits piano, all synthesised in code
-- Web Speech API for the guards' voices
-- Vanilla JavaScript. No frameworks, no assets, no network requests.
+<br/>
 
-## Credits
+## 🔧 Under the Hood
+
+No engine, no framework, no build step, and no network requests.
+
+| Layer | What it does |
+|-------|--------------|
+| **Rendering** | HTML5 Canvas 2D at 960 x 600, with a camera that follows you, dynamic lighting, and every cinematic drawn in code |
+| **Level generation** | Each prison is generated procedurally from the level number: floors, rooms, ladders, furniture, guards, and layered soil |
+| **Guard AI** | Pathfinding with breadth-first search, plus a state machine that handles patrol, daily routines, investigation, chase and madness |
+| **Audio** | Every sound is synthesised live with the Web Audio API, from shovel hits to alarms to the credits piano |
+| **Voices** | Guard speech uses the browser's Web Speech API, and its volume fades with distance |
+| **Input** | Keyboard, plus pointer events for the on-screen D-pad and buttons on touch devices |
+
+<details>
+<summary><b>🧠 See how a guard thinks</b></summary>
+
+<br/>
+
+```mermaid
+stateDiagram-v2
+    [*] --> Patrol
+    Patrol --> Routine: idle timer
+    Routine --> Patrol: finished
+    Patrol --> Check: noise or roll call
+    Check --> Look: reaches your cell
+    Look --> Patrol: clean cell
+    Look --> Suspicious: shovel seen
+    Suspicious --> Patrol: calms down
+    Patrol --> Hunt: spots you
+    Look --> Hunt: empty cell
+    Hunt --> Mad: trapped underground
+    Mad --> Hunt: finds a path to you
+```
+
+</details>
+
+<br/>
+
+## 👥 Credits
 
 A **Beura Labs** original.
 
@@ -108,12 +248,14 @@ A **Beura Labs** original.
 | Music and sound design | Ansuman Dakua |
 | Special thanks | Shreeya Mishra |
 
----
+<br/>
 
 <div align="center">
 
-&copy; 2026 Beura Labs. All rights reserved.
+**If you escaped Maximum Security, you can escape anything.**
 
-*The journey ends. The story lives on.*
+[▶ Play Escape Shaft](https://escape-shaft.vercel.app)
+
+<sub>&copy; 2026 Beura Labs. All rights reserved. &nbsp;&bull;&nbsp; *The journey ends. The story lives on.*</sub>
 
 </div>
