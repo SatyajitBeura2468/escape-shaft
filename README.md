@@ -4,6 +4,8 @@
 
 **A stealth tunnel-escape game. Five prisons. One shovel. One way out.**
 
+[▶ **PLAY ESCAPE SHAFT**](https://escape-shaft.vercel.app)
+
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSatyajitBeura2468%2Fescape-shaft&project-name=escape-shaft&repository-name=escape-shaft)
 
 ![Single file](https://img.shields.io/badge/single%20file-index.html-ffb347?style=for-the-badge&labelColor=0b0d12)
@@ -84,7 +86,7 @@ Then visit `http://localhost:8000`.
 
 **On Vercel**
 
-Click the **Deploy with Vercel** button at the top. Vercel detects a static site, so the defaults work with no settings changed.
+[Play the live game](https://escape-shaft.vercel.app). Vercel hosts the static `index.html` directly, with no build step or extra settings.
 
 ## Built with
 
