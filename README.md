@@ -29,7 +29,7 @@
 <br/>
 
 > *Five prisons. One shovel. One way out.*
-> A stealth-puzzle tunnel-escape game that runs from a single HTML file, on your laptop or on your phone.
+> A stealth-puzzle tunnel-escape game built as a single HTML5 Canvas app, with a local audio library for music, ambience and effects.
 
 <br/>
 
@@ -37,8 +37,8 @@
 <tr>
 <td align="center" width="180"><h2>5</h2><sub>PRISONS<br/>of rising difficulty</sub></td>
 <td align="center" width="180"><h2>1</h2><sub>FILE<br/>the whole game</sub></td>
-<td align="center" width="180"><h2>0</h2><sub>DEPENDENCIES<br/>no libraries, no assets</sub></td>
-<td align="center" width="180"><h2>100%</h2><sub>SYNTHESISED<br/>sound and music in code</sub></td>
+<td align="center" width="180"><h2>21</h2><sub>AUDIO FILES<br/>music and effects</sub></td>
+<td align="center" width="180"><h2>4</h2><sub>AUDIO LAYERS<br/>music, ambience, SFX, voices</sub></td>
 </tr>
 </table>
 
@@ -143,6 +143,14 @@ Finish the game and a second mode unlocks. You will not enjoy it as much as the 
 
 <br/>
 
+## 🔊 Audio Design
+
+The soundscape is layered rather than being one loud loop: story/menu music during cinematic sections, a separate gameplay loop in the prisons, low procedural room tone, and short effects for movement, doors, metal, furniture, switches, bells, alerts and pickups. Guards have footsteps with stereo panning based on their distance and side of the player, and a subtle siren during a chase. Prisoner and guard chatter remains speech-synthesised for now; recorded creator voices can be added after explicit permission is confirmed.
+
+The sound files and source licences are listed in [`audio/ASSET_CREDITS.md`](audio/ASSET_CREDITS.md). Creator recording requirements are in [`audio/CREATOR_ASSETS.md`](audio/CREATOR_ASSETS.md).
+
+<br/>
+
 ## 🏛️ The Five Prisons
 
 | # | Prison | Layout | Guards | Threat | Tagline |
@@ -168,6 +176,8 @@ Each prison has its own colour palette, wall texture, room set and lighting, fro
 | Mute guard voices | `M` | n/a |
 | Restart the level | `R` | n/a |
 | How to play | `H` on the title screen | Tap **HOW TO PLAY** |
+| Mute all audio | `N` | Keyboard only |
+| Mute guard/prisoner voices | `M` | Keyboard only |
 
 > **Tip:** walk into chairs, crates and beds to climb them.
 
@@ -175,7 +185,7 @@ Each prison has its own colour palette, wall texture, room set and lighting, fro
 
 ## 🚀 Run It
 
-The whole game is one self-contained `index.html`. There is nothing to install and nothing to build.
+The game is a single `index.html` app plus a small `audio/` library. There is nothing to install and nothing to build.
 
 **▶ Play online:** https://escape-shaft.vercel.app
 
@@ -187,7 +197,7 @@ cd escape-shaft
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000`. You can also just double-click `index.html`.
+Then open `http://localhost:8000`. Use a local server so the browser can load the bundled audio files; direct `file://` opening may block them.
 
 **☁️ Deploy your own copy**
 
@@ -199,15 +209,15 @@ Vercel detects a static site, so the defaults work with no settings changed.
 
 ## 🔧 Under the Hood
 
-No engine, no framework, no build step, and no network requests.
+No engine, no framework and no build step. Audio is loaded from files bundled with the repository; there are no remote audio dependencies.
 
 | Layer | What it does |
 |-------|--------------|
 | **Rendering** | HTML5 Canvas 2D at 960 x 600, with a camera that follows you, dynamic lighting, and every cinematic drawn in code |
 | **Level generation** | Each prison is generated procedurally from the level number: floors, rooms, ladders, furniture, guards, and layered soil |
 | **Guard AI** | Pathfinding with breadth-first search, plus a state machine that handles patrol, daily routines, investigation, chase and madness |
-| **Audio** | Every sound is synthesised live with the Web Audio API, from shovel hits to alarms to the credits piano |
-| **Voices** | Guard speech uses the browser's Web Speech API, and its volume fades with distance |
+| **Audio** | Separate music, ambience and SFX buses; CC0 music and effects; procedural room tone and chase siren; the original synthesised credits piano remains |
+| **Voices** | Prisoner and guard dialogue uses the browser's Web Speech API, with distance-based volume; `M` mutes voices |
 | **Input** | Keyboard, plus pointer events for the on-screen D-pad and buttons on touch devices |
 
 <details>
